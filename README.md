@@ -5,9 +5,11 @@
   <img src="light.svg" width="100%" alt="Breno Costa, full-stack developer, TypeScript end to end. React, TanStack, Tailwind, Bun, Elysia, PostgreSQL, AWS, Terraform and Docker. Between 9 am and 2 am, a person at a desk slowly turns into a shrimp.">
 </picture>
 
-Hey, I'm Breno, a full-stack developer from Brazil.
+Hey, I'm Breno, a full-stack developer from Brazil. I've been building software professionally for five years.
 
-I build web products in TypeScript, from the database to the screen. Most of my time goes into one private product, and I work on every layer of it: schema and migrations, API, permissions, interface, tests and the cloud it runs on.
+Today I work at **iSEPRO**, on a platform for industrial risk engineering, and I touch every layer of it: schema and migrations, API, permissions, interface, tests and the cloud it runs on. Before that I was at **Carmo Energy**, an oil and gas operator in Sergipe.
+
+[LinkedIn](https://www.linkedin.com/in/breno-souza-6871081ab/) · [brenosouza.dev@gmail.com](mailto:brenosouza.dev@gmail.com)
 
 ### What I spend my days on
 
